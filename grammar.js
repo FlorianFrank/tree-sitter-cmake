@@ -42,8 +42,8 @@ export default grammar({
     variable: ($) => prec.left(repeat1(choice(/[^\\"{}$]/, "$", $.escape_sequence, $.variable_ref))),
     variable_ref: ($) => choice($.normal_var, $.env_var, $.cache_var),
     normal_var: ($) => seq("$", "{", $.variable, "}"),
-    env_var: ($) => seq("$", "ENV", "{", $.variable, "}"),
-    cache_var: ($) => seq("$", "CACHE", "{", $.variable, "}"),
+    env_var: ($) => seq("$ENV{", $.variable, "}"),
+    cache_var: ($) => seq("$CACHE{", $.variable, "}"),
 
     bracket_argument: ($) => seq($.bracket_argument_open, $.bracket_argument_content, $.bracket_argument_close),
     bracket_comment: ($) => seq($.bracket_comment_open, $.bracket_comment_content, $.bracket_comment_close),
