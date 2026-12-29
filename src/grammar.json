@@ -131,15 +131,7 @@
       "members": [
         {
           "type": "STRING",
-          "value": "$"
-        },
-        {
-          "type": "STRING",
-          "value": "ENV"
-        },
-        {
-          "type": "STRING",
-          "value": "{"
+          "value": "$ENV{"
         },
         {
           "type": "SYMBOL",
@@ -156,15 +148,7 @@
       "members": [
         {
           "type": "STRING",
-          "value": "$"
-        },
-        {
-          "type": "STRING",
-          "value": "CACHE"
-        },
-        {
-          "type": "STRING",
-          "value": "{"
+          "value": "$CACHE{"
         },
         {
           "type": "SYMBOL",

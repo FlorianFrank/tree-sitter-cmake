@@ -23,8 +23,8 @@
   (identifier) @function)
 
 [
-  "ENV"
-  "CACHE"
+  "$ENV{"
+  "$CACHE{"
 ] @module
 
 [
