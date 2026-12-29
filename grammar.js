@@ -35,7 +35,7 @@ export default grammar({
     source_file: ($) => repeat($._untrimmed_command_invocation),
 
     escape_sequence: ($) => choice($._escape_identity, $._escape_encoded, $._escape_semicolon),
-    _escape_identity: (_) => /\\[^A-Za-z0-9;]/,
+    _escape_identity: (_) => /\\[^;]/,
     _escape_encoded: (_) => choice("\\t", "\\r", "\\n"),
     _escape_semicolon: (_) => choice(";", "\\;"),
 

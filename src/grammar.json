@@ -28,7 +28,7 @@
     },
     "_escape_identity": {
       "type": "PATTERN",
-      "value": "\\\\[^A-Za-z0-9;]"
+      "value": "\\\\[^;]"
     },
     "_escape_encoded": {
       "type": "CHOICE",
